@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sabarinathan B | QA Automation Engineer &amp; SDET</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fff;--fg:#0a0a0a;--mute:#666;--line:#e4e4e4;--soft:#f5f5f5}
+  :root[data-theme="dark"]{--bg:#0a0a0a;--fg:#fff;--mute:#a1a1a1;--line:#2a2a2a;--soft:#141414}
+  *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg);transition:background .25s,color .25s}
+  h1,h2,h3,.brand{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  section{padding:72px 0 0}
+  h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px}
+  .sub{color:var(--mute);margin:0 0 26px;max-width:60ch}
+  nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:20px;height:60px;overflow-x:auto;white-space:nowrap}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;margin-right:auto}
+  .mono{width:32px;height:32px;border-radius:8px;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-size:.85rem}
+  nav a.l{color:var(--mute);text-decoration:none;font-size:.92rem} nav a.l:hover{color:var(--fg)}
+  .theme{background:none;border:1px solid var(--line);color:var(--fg);border-radius:8px;width:34px;height:34px;font-size:1.1rem;cursor:pointer}
+  .hero{padding:96px 0 0}
+  .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .role{font-family:"Space Grotesk",system-ui,sans-serif;font-size:1.25rem;margin:14px 0;color:var(--mute)}
+  .btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;text-decoration:none;margin:16px 10px 0 0;border:1px solid var(--fg);transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)} .btn.p{background:var(--fg);color:var(--bg)}
+  .stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+  .stats b{display:block;font:700 1.9rem "Space Grotesk",system-ui,sans-serif} .stats span{color:var(--mute);font-size:.88rem}
+  .card{background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .chip{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:999px;padding:6px 15px;font:inherit;font-size:.9rem;cursor:pointer}
+  .chip.on{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  .proj{text-align:left;cursor:pointer;font:inherit;color:inherit;transition:transform .15s,border-color .15s}
+  .proj:hover{transform:translateY(-3px);border-color:var(--fg)}
+  .proj p{color:var(--mute);font-size:.92rem;margin:8px 0 0}
+  .proj.on{background:var(--fg);color:var(--bg);border-color:var(--fg)} .proj.on p{color:var(--bg);opacity:.8}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .tag{border:1px solid var(--line);border-radius:6px;padding:2px 9px;font-size:.78rem}
+  .proj.on .tag{border-color:color-mix(in srgb,var(--bg) 40%,transparent)}
+  .detail{margin-top:18px;background:var(--soft)}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .skill h3{font-size:1.05rem;margin-bottom:6px} .skill .tag{font-size:.88rem;padding:4px 12px;border-radius:999px}
+  .points{margin:12px 0 0;padding-left:20px;display:grid;gap:8px}
+  ul.plain{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  ul.plain li{border-left:2px solid var(--fg);padding:2px 0 2px 16px} ul.plain span{display:block;color:var(--mute);font-size:.92rem}
+  .links{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+  .links a{text-decoration:none;transition:transform .15s,border-color .15s} .links a:hover{transform:translateY(-3px);border-color:var(--fg)}
+  .links span{display:block;color:var(--mute);font-size:.88rem;overflow-wrap:anywhere}
+  .copy{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;margin-bottom:12px;cursor:pointer;font:inherit;color:inherit;text-align:left}
+  .copy:hover{border-color:var(--fg)}
+  footer{padding:64px 0 40px;color:var(--mute);text-align:center;font-size:.9rem}
+  #bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+  .blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.10;background:var(--fg);z-index:0;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+  .b1{width:420px;height:420px;top:-120px;left:-100px}
+  .b2{width:360px;height:360px;bottom:-120px;right:-80px;animation-duration:24s;animation-delay:-8s}
+  @keyframes drift{to{transform:translate(120px,80px) scale(1.2)}}
+  #spot{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,30%),color-mix(in srgb,var(--fg) 7%,transparent),transparent 70%)}
+  #root{position:relative;z-index:1}
+  .caret{display:inline-block;width:2px;height:1.1em;background:var(--fg);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+  @supports (animation-timeline:view()){
+    section h2,section .card{animation:reveal linear backwards;animation-timeline:view();animation-range:entry 0% entry 35%}
+    @keyframes reveal{from{opacity:0;transform:translateY(30px)}}
+  }
+  :focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+  @media(max-width:760px){.hero{padding-top:56px}}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas><div class="blob b1"></div><div class="blob b2"></div><div id="spot"></div>
+<div id="root"></div>
+<script>
+(function () {
+  var c = document.getElementById("bg"), ctx = c.getContext("2d");
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var w, h, pts = [], mouse = { x: -9999, y: -9999 };
+  var root = document.documentElement;
+  function color() { return getComputedStyle(root).getPropertyValue("--fg").trim() || "#000"; }
+  var col = color();
+  new MutationObserver(function () { col = color(); if (reduce) frame(); }).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+  function size() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = innerWidth; h = innerHeight;
+    c.width = w * dpr; c.height = h * dpr; c.style.width = w + "px"; c.style.height = h + "px";
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.min(110, Math.floor(w * h / 14000));
+    pts = [];
+    for (var i = 0; i < n; i++) pts.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35, r: Math.random() * 1.4 + .6 });
+  }
+  function frame() {
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = col; ctx.strokeStyle = col; ctx.lineWidth = 1;
+    for (var i = 0; i < pts.length; i++) {
+      var p = pts[i];
+      if (!reduce) {
+        var dx = p.x - mouse.x, dy = p.y - mouse.y, d = Math.sqrt(dx * dx + dy * dy);
+        if (d < 140 && d > 0) { p.x += dx / d * 1.2; p.y += dy / d * 1.2; }
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0) p.x = w; if (p.x > w) p.x = 0; if (p.y < 0) p.y = h; if (p.y > h) p.y = 0;
+      }
+      ctx.globalAlpha = .55; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283); ctx.fill();
+      for (var j = i + 1; j < pts.length; j++) {
+        var q = pts[j], e = Math.hypot(p.x - q.x, p.y - q.y);
+        if (e < 130) { ctx.globalAlpha = (1 - e / 130) * .28; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); }
+      }
+      var m = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+      if (m < 170) { ctx.globalAlpha = (1 - m / 170) * .5; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
+    }
+    ctx.globalAlpha = 1;
+    if (!reduce && !document.hidden) requestAnimationFrame(frame);
+  }
+  addEventListener("resize", function () { size(); if (reduce) frame(); });
+  addEventListener("mousemove", function (e) {
+    mouse.x = e.clientX; mouse.y = e.clientY;
+    root.style.setProperty("--mx", e.clientX + "px"); root.style.setProperty("--my", e.clientY + "px");
+  });
+  addEventListener("mouseout", function () { mouse.x = mouse.y = -9999; });
+  document.addEventListener("visibilitychange", function () { if (!document.hidden && !reduce) requestAnimationFrame(frame); });
+  size(); frame();
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+const D = {
+  name: "SABARINATHAN B",
+  role: "QA Automation Engineer | SDET",
+  about: "QA Automation Engineer and SDET with 3 years of experience at Tata Consultancy Services in the Banking and Financial Services (BFSI / DTCC) domain. I specialize in end-to-end automation across UI (Selenium WebDriver, Java 17, TestNG), API (REST Assured, Postman, SOAP UI) and Batch/Database layers (SQL, JDBC, Autosys). I build Hybrid Data-Driven and POM frameworks, run parallel CI/CD pipelines with Jenkins and Selenium Grid, and maintain quality with SonarQube, Extent and Allure Reports in Agile/Scrum teams.",
+  email: "sab27bala@gmail.com",
+  phone: "+91 9360352210",
+  location: "Bengaluru, Karnataka",
+  stats: [["3", "Years at TCS"], ["450+", "UI test scripts"], ["150+", "REST API endpoints"], ["300+", "Batch & backend cases"]],
+  experience: [{
+    title: "Quality Assurance Automation Engineer",
+    place: "Tata Consultancy Services (TCS), Bengaluru",
+    period: "Jan 2024 – Present",
+    points: [
+      "UI Testing: Automated 450+ UI test scripts using Java 17, Selenium WebDriver and TestNG in a Hybrid Data-Driven and POM framework (PageFactory, Maven), reducing manual regression effort by 40% per release.",
+      "API Testing: Built automated suites for 150+ REST API endpoints using REST Assured (JSON schema verification, DTO validation against Oracle DB), complemented by Postman and SOAP UI.",
+      "Batch & Database Testing: Executed and validated 300+ batch and backend test cases with JDBC and SQL, verifying Spring jar executions, Autosys/Bluezone jobs and financial calculations.",
+      "CI/CD: Managed parallel execution through Jenkins pipelines and Selenium Grid, generated Extent and Allure reports, and led failure analysis.",
+      "Code Quality: Enforced framework quality with SonarQube, Git and Bitbucket, raised and reviewed pull requests, and managed credentials securely without hardcoding.",
+      "Agile: Led functional, regression and end-to-end testing, authored test plans in ALM/AQM, logged defects with RCA in JIRA and presented sprint demos to client stakeholders."
+    ]
+  }],
+  projects: [{
+    title: "Participant Fund System Modernization",
+    description: "DTCC, BFSI domain. Designed and automated UI, API and batch workflows for fund allocation and trade settlement with a Hybrid Framework (AAA pattern). Architected reusable POM classes with centralized endpoints, SQL queries and DTOs. Ran parallel Jenkins and Selenium Grid execution, analyzed failures with Allure and Extent Reports, and handled client reviews and sprint demos with Product Owner sign-off.",
+    tech: ["Java 17", "Selenium", "TestNG", "Maven", "REST Assured", "SQL", "Jenkins", "Selenium Grid", "Bitbucket"]
+  }, {
+    title: "COBOL Modernization",
+    description: "DTCC, BFSI domain. Ran parallel testing of modernized Java batch jobs (Autosys, PuTTY/Spring jars) against legacy COBOL jobs (Bluezone). Validated input and output files with WinSCP and compared data with SQL (AQT, Oracle) to ensure 100% financial calculation accuracy. Added regression and comparison suites to Jenkins and coordinated UAT readiness.",
+    tech: ["Java 17", "SQL", "Autosys", "PuTTY", "Bluezone", "WinSCP", "AQT", "Jenkins"]
+  }],
+  skills: [
+    ["Programming & Core", ["Java 17", "OOP", "Collections", "Java 8 Streams", "SQL", "JDBC"]],
+    ["UI Automation", ["Selenium WebDriver", "TestNG", "POM", "PageFactory", "Explicit Waits", "Dynamic Locators", "Hybrid & Data-Driven Frameworks"]],
+    ["API Testing", ["REST Assured", "Postman", "SOAP UI", "JSON Schema Validation", "DTO Pattern"]],
+    ["Batch & Database Testing", ["Autosys", "PuTTY", "Bluezone", "WinSCP", "AQT", "TOAD", "Oracle DB"]],
+    ["Build, CI/CD & Quality", ["Maven", "Jenkins Pipelines", "Selenium Grid", "Git", "Bitbucket", "SonarQube"]],
+    ["Reporting & Security", ["Extent Reports", "Allure Reports", "Privileged Access Management (PAM)"]],
+    ["Test & Defect Management", ["JIRA", "ALM/AQM"]],
+    ["IDEs & AI Tools", ["IntelliJ IDEA", "Eclipse", "GitHub Copilot", "Amazon Q", "Kiro"]]
+  ],
+  education: [{ title: "B.Tech – Information Technology", detail: "Muthayammal Engineering College, Namakkal. Aug 2019 – May 2023. Grade: A" }],
+  profiles: [{ label: "LinkedIn", handle: "sabarinathan-b-sdet", url: "https://linkedin.com/in/sabarinathan-b-sdet" }]
+};
+
+const { useState, useEffect } = React;
+const html = htm.bind(React.createElement);
+
+function Section({ id, title, sub, children }) {
+  return html`<section id=${id}><div class="wrap">
+    <h2 style=${{ marginBottom: sub ? "8px" : "22px" }}>${title}</h2>
+    ${sub && html`<p class="sub">${sub}</p>`}${children}
+  </div></section>`;
+}
+
+function Nav({ dark, setDark }) {
+  const links = ["Experience", "Projects", "Skills", "Education", "Profiles", "Contact"];
+  return html`<nav><div class="wrap">
+    <a class="brand" href="#top"><span class="mono">SB</span>${D.name}</a>
+    ${links.map(l => html`<a class="l" key=${l} href=${"#" + l.toLowerCase()}>${l}</a>`)}
+    <button class="theme" aria-label="Toggle theme" onClick=${() => setDark(!dark)}>◐</button>
+  </div></nav>`;
+}
+
+function Typed({ text }) {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const [n, setN] = useState(reduce ? text.length : 0);
+  useEffect(() => {
+    if (n >= text.length) return;
+    const t = setTimeout(() => setN(n + 1), 45);
+    return () => clearTimeout(t);
+  }, [n]);
+  return html`<span>${text.slice(0, n)}</span><span class="caret"></span>`;
+}
+
+function Hero() {
+  return html`<div class="wrap hero" id="top">
+    <h1>${D.name}</h1>
+    <div class="role"><${Typed} text=${D.role} /></div>
+    <p style=${{ maxWidth: "62ch" }}>${D.about}</p>
+    <a class="btn p" href="#projects">See my projects</a>
+    <a class="btn" href="#contact">Get in touch</a>
+    <div class="stats">${D.stats.map(s => html`<div key=${s[1]}><b>${s[0]}</b><span>${s[1]}</span></div>`)}</div>
+  </div>`;
+}
+
+function Experience() {
+  return html`<${Section} id="experience" title="Experience">
+    ${D.experience.map(x => html`<div class="card" key=${x.title}>
+      <h3>${x.title}</h3>
+      <div style=${{ color: "var(--mute)", marginTop: "6px" }}>${x.place} · ${x.period}</div>
+      <ul class="points">${x.points.map(p => html`<li key=${p}>${p}</li>`)}</ul>
+    </div>`)}
+  <//>`;
+}
+
+function Projects() {
+  const tags = ["All", "Java 17", "Selenium", "REST Assured", "SQL", "Autosys", "Jenkins"];
+  const [tag, setTag] = useState("All");
+  const [sel, setSel] = useState(null);
+  const shown = D.projects.filter(p => tag === "All" || p.tech.includes(tag));
+  return html`<${Section} id="projects" title="Projects" sub="Filter the list, then pick one.">
+    <div class="tabs">${tags.map(t => html`
+      <button key=${t} class=${"chip" + (t === tag ? " on" : "")} onClick=${() => { setTag(t); setSel(null); }}>${t}</button>`)}
+    </div>
+    <div class="grid">${shown.map(p => html`
+      <button key=${p.title} class=${"card proj" + (p === sel ? " on" : "")} onClick=${() => setSel(p)}>
+        <h3>${p.title}</h3><p>${p.description}</p>
+        <div class="tags">${p.tech.map(t => html`<span class="tag" key=${t}>${t}</span>`)}</div>
+      </button>`)}
+    </div>
+    ${sel && html`<div class="card detail"><h3>${sel.title}</h3><p>${sel.description}</p></div>`}
+  <//>`;
+}
+
+function Skills() {
+  return html`<${Section} id="skills" title="Skills" sub="The tools and technologies I work with.">
+    <div class="grid">${D.skills.map(([group, items]) => html`
+      <div class="card skill" key=${group}><h3>${group}</h3>
+        <div class="tags">${items.map(s => html`<span class="tag" key=${s}>${s}</span>`)}</div>
+      </div>`)}
+    </div>
+  <//>`;
+}
+
+function Education() {
+  return html`<${Section} id="education" title="Education">
+    <ul class="plain">${D.education.map(e => html`<li key=${e.title}><strong>${e.title}</strong><span>${e.detail}</span></li>`)}</ul>
+  <//>`;
+}
+
+function Profiles() {
+  return html`<${Section} id="profiles" title="Find me online">
+    <div class="links">${D.profiles.map(x => html`
+      <a class="card" key=${x.url} href=${x.url} target="_blank" rel="noopener noreferrer"><strong>${x.label}</strong><span>${x.handle}</span></a>`)}</div>
+  <//>`;
+}
+
+function CopyRow({ value }) {
+  const [done, setDone] = useState(false);
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(value); setDone(true); setTimeout(() => setDone(false), 1500); } catch (e) {}
+  };
+  return html`<button class="card copy" onClick=${copy}><span>${value}</span><strong>${done ? "Copied" : "Copy"}</strong></button>`;
+}
+
+function App() {
+  const [dark, setDark] = useState(() => window.matchMedia("(prefers-color-scheme: dark)").matches);
+  useEffect(() => { document.documentElement.dataset.theme = dark ? "dark" : "light"; }, [dark]);
+  return html`<${React.Fragment}>
+    <${Nav} dark=${dark} setDark=${setDark} />
+    <${Hero} /><${Experience} /><${Projects} /><${Skills} /><${Education} /><${Profiles} />
+    <${Section} id="contact" title="Let's work together" sub=${D.location + ". Tap a detail to copy it."}>
+      <${CopyRow} value=${D.email} /><${CopyRow} value=${D.phone} />
+    <//>
+    <footer>© ${new Date().getFullYear()} ${D.name}</footer>
+  <//>`;
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
+</script>
+</body>
+</html>
